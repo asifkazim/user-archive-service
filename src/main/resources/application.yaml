@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: User Archive Service
+  profiles:
+    active: dev
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics
+      path-mapping:
+        health: snoop
+  endpoint:
+    health:
+      show-details: always
